@@ -5,12 +5,12 @@
 <h1 align="center">Hi 👋, I'm Sargam Tripathi</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=GenAI+%26+LLM+Engineer+%E2%80%A2+MCP+Tool+Orchestration;Local+Multimodal+RAG+%E2%80%A2+Neo4j+Knowledge+Graphs;Computer+Vision+%26+Edge+ML+%E2%80%A2+ONNX+%26+TensorRT;B.Tech+Mathematics+%26+Computing+%40+RGIPT+Bengaluru" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=660&lines=GenAI+%26+LLM+Engineer+%E2%80%A2+MCP+Tool+Orchestration;Local+Multimodal+RAG+%E2%80%A2+Neo4j+Knowledge+Graphs;Computer+Vision+%26+Edge+ML+%E2%80%A2+ONNX+%26+TensorRT;B.Tech+Mathematics+%26+Computing+%40+RGIPT+Bengaluru" alt="Typing SVG" />
 </p>
 
 <p align="center">
   Final-year <b>Mathematics &amp; Computing</b> undergrad (Minor in Finance) at <b>RGIPT Bengaluru</b>.<br/>
-  Turning <b>GenAI agents</b>, <b>privacy-preserving RAG</b>, and <b>edge computer vision</b> into systems that ship.
+  Turning <b>agentic AI</b>, <b>privacy-preserving RAG</b>, and <b>edge computer vision</b> into production-ready systems.
 </p>
 
 <p align="center">
@@ -26,12 +26,35 @@
   <img src="https://komarev.com/ghpvc/?username=Sargam-max&label=PROFILE%20VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile views" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
-<table>
+<table width="100%">
+  <tr>
+    <td align="center" width="25%">
+      <b>85,000+</b><br/>
+      <sub>Annotated CV Frames Curated (@ SkyAI)</sub>
+    </td>
+    <td align="center" width="25%">
+      <b>8 Isolated MCP Tools</b><br/>
+      <sub>Per-User OAuth Voice Agent</sub>
+    </td>
+    <td align="center" width="25%">
+      <b>Top 50</b><br/>
+      <sub>HP Power Lab 2.0</sub>
+    </td>
+    <td align="center" width="25%">
+      <b>Finalist (8,500+ Teams)</b><br/>
+      <sub>Cyber-Suraksha National Hackathon</sub>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>🔭 Current Focus</h3>
+      <h3>🔭 Current Engineering Focus</h3>
       <ul>
         <li>🤖 <b>Agentic AI &amp; Voice Systems</b> — Multi-hop LangGraph agents, MCP tool servers, LiveKit / WebRTC streaming</li>
         <li>🧠 <b>Multimodal &amp; Graph RAG</b> — Docling, Gemma 3 (Ollama), BGE embeddings, FAISS, cross-encoder reranking &amp; Neo4j (LightRAG)</li>
@@ -41,7 +64,7 @@
     <td width="50%" valign="top">
       <h3>💼 Experience &amp; Education</h3>
       <ul>
-        <li>🛸 <b>Computer Vision &amp; ML Intern @ SkyAI</b> <i>(May – Aug 2026)</i> — Recovered 25k+ thermal frames via custom binary parser; merged 85k+ frames; deployed YOLOv8/v11 + SAHI on ONNX/TensorRT</li>
+        <li>🛸 <b>Computer Vision &amp; ML Intern @ SkyAI</b> <i>(May – Aug 2026)</i> — Built custom binary parser recovering 25k+ thermal frames; merged 85k+ frames; deployed YOLOv8/v11 + SAHI via ONNX/TensorRT</li>
         <li>🔬 <b>AI Research Intern @ AICTE</b> <i>(Mar – Apr 2025)</i> — Statistical ML benchmarking &amp; feature selection</li>
         <li>🎓 <b>RGIPT Bengaluru</b> <i>(2023 – 2027)</i> — B.Tech Mathematics &amp; Computing (Minor in Finance)</li>
       </ul>
@@ -49,26 +72,38 @@
   </tr>
 </table>
 
----
-
-### 🚀 Featured Repositories & Systems
-
 <p align="center">
-  <a href="https://github.com/Sargam-max/VOICE_AGENT_-1">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sargam-max&repo=VOICE_AGENT_-1&theme=tokyonight&hide_border=true" alt="VOICE_AGENT_-1" />
-  </a>
-  <a href="https://github.com/Sargam-max/multimodal_rag">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sargam-max&repo=multimodal_rag&theme=tokyonight&hide_border=true" alt="multimodal_rag" />
-  </a>
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
-<p align="center">
-  <a href="https://github.com/Sargam-max/Campus_connect">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sargam-max&repo=Campus_connect&theme=tokyonight&hide_border=true" alt="Campus_connect" />
-  </a>
-  <a href="https://github.com/Sargam-max/Timeseries-ds-pipeline">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sargam-max&repo=Timeseries-ds-pipeline&theme=tokyonight&hide_border=true" alt="Timeseries-ds-pipeline" />
-  </a>
-</p>
+
+<h3 align="center">🚀 Featured Repositories &amp; Systems</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Sargam-max/VOICE_AGENT_-1">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sargam-max&repo=VOICE_AGENT_-1&theme=tokyonight&hide_border=true" alt="VOICE_AGENT_-1" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Sargam-max/multimodal_rag">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sargam-max&repo=multimodal_rag&theme=tokyonight&hide_border=true" alt="multimodal_rag" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Sargam-max/Campus_connect">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sargam-max&repo=Campus_connect&theme=tokyonight&hide_border=true" alt="Campus_connect" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Sargam-max/Timeseries-ds-pipeline">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sargam-max&repo=Timeseries-ds-pipeline&theme=tokyonight&hide_border=true" alt="Timeseries-ds-pipeline" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 | System | Key Engineering Highlights | Stack |
 | :--- | :--- | :--- |
@@ -78,9 +113,11 @@
 | **[Campus Compass](https://github.com/Sargam-max/Campus_connect)** | Semantic search over scanned institutional documents using PaddleOCR, Gemma &amp; FAISS with Swagger API docs and three user personas | `Gemma` `FAISS` `PaddleOCR` `FastAPI` |
 | **[Time-Series ML Pipeline](https://github.com/Sargam-max/Timeseries-ds-pipeline)** | End-to-end feature selection (77% feature reduction), anomaly detection &amp; multi-horizon forecasting with a 7-metric evaluation suite | `Python` `scikit-learn` `Time-Series` |
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
-### 🛠️ Technical Arsenal
+<h3 align="center">🛠️ Technical Arsenal</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -95,9 +132,11 @@
 | **Computer Vision** | OpenCV, YOLOv8 / YOLOv11, SAHI Tiled Inference, PaddleOCR, ONNX, TensorRT |
 | **Backend &amp; Infra** | Python, C++, SQL, JavaScript, FastAPI, REST APIs, PostgreSQL, Docker, Git, CI/CD, Linux, AWS, GCP |
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
-### 🏆 Recognition &amp; Milestones
+<h3 align="center">🏆 Recognition &amp; Milestones</h3>
 
 - 🛡️ **Cyber-Suraksha National Hackathon (Finalist, 8,500+ teams)** — Built *Sentinel AI*, a two-tier mule-account detection system (`XGBoost`, `GraphSAGE`, `SHAP`)
 - 🎓 **Amazon ML Summer School 2026** — Completed the applied ML program on deep learning and scalable ML systems
@@ -105,20 +144,32 @@
 - 🌟 **Grace Hopper Advancing Inclusion Scholar '24 (AnitaB.org)** — Scholarship recipient for GHC 2024
 - ⚡ **AlgoUniversity DSA Fellowship (Top 0.1% of 20,000+ applicants)** · **5★ HackerRank**
 
----
-
-### 📊 GitHub Analytics
-
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sargam-max&show_icons=true&theme=tokyonight&hide_border=true" alt="Sargam's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sargam-max&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
+
+<h3 align="center">📊 GitHub Analytics</h3>
+
+<table width="100%">
+  <tr>
+    <td width="54%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Sargam-max&show_icons=true&theme=tokyonight&hide_border=true" alt="Sargam's GitHub Stats" />
+    </td>
+    <td width="46%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sargam-max&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Sargam-max&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
 <p align="center">
-  <sub>Open to ML, GenAI &amp; Data Science internships and full-time roles · <a href="https://sargam-ml-portfolio.vercel.app/">Explore full portfolio ↗</a></sub>
+  <b>Open to ML, GenAI &amp; Data Science internships and full-time roles</b><br/>
+  <a href="https://sargam-ml-portfolio.vercel.app/">Portfolio ↗</a> · <a href="https://www.linkedin.com/in/sargamtri">LinkedIn ↗</a> · <a href="mailto:sargam688@gmail.com">sargam688@gmail.com</a>
 </p>
