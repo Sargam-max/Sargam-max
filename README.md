@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Sargam's Late-Night ML & Coding Workspace" width="100%" />
+  <img src="./assets/banner.gif" alt="Sargam's Late-Night ML & Coding Workspace" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Sargam Tripathi</h1>
