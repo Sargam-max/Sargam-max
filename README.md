@@ -103,7 +103,7 @@
 - 🎓 **Amazon ML Summer School 2026** — Completed the applied ML program on deep learning and scalable ML systems
 - 🚀 **HP Power Lab 2.0 (Top 50)** — Selected among the top 50 participants
 - 🌟 **Grace Hopper Advancing Inclusion Scholar '24 (AnitaB.org)** — Scholarship recipient for GHC 2024
-- ⚡ **AlgoUniversity DSA Fellowship (Top 0.1% of 20,000+ applicants)** · **5★ HackerRank** · **JEE Advanced Top 1.75%** (180,000+ candidates)
+- ⚡ **AlgoUniversity DSA Fellowship (Top 0.1% of 20,000+ applicants)** · **5★ HackerRank**
 
 ---
 
