@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.png" alt="Sargam's Late-Night ML & Coding Workspace" width="100%" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Sargam Tripathi</h1>
 <h3 align="center">GenAI & LLM Engineer | ML & Computer Vision | Mathematics & Computing @ RGIPT</h3>
 
@@ -13,11 +17,9 @@
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Sargam-max&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-
-<br /><br />
-
-<img align="right" alt="Coding at night" width="380" src="./assets/coding.svg" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sargam-max&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
 - 🔭 Currently building **Agentic AI systems, Multi-hop RAG pipelines & Edge Computer Vision**
 - 🌱 Diving deeper into **MCP tool orchestration, Knowledge Graphs (Neo4j / LightRAG) & ONNX / TensorRT**
@@ -25,8 +27,6 @@
 - 🎓 **B.Tech in Mathematics & Computing** (Minor in Finance) @ **RGIPT Bengaluru**
 - 🌐 **Portfolio:** **[sargam-ml-portfolio.vercel.app](https://sargam-ml-portfolio.vercel.app/)**
 - 📫 Reach me at: **[sargam688@gmail.com](mailto:sargam688@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/sargamtri)**
-
-<br clear="right" />
 
 ---
 
