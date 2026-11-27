@@ -50,14 +50,14 @@
 | **[Real-Time Voice AI Assistant](https://github.com/Sargam-max/VOICE_AGENT_-1)** | Streaming STT → Gemini 2.5 Flash → TTS voice agent with 8 isolated MCP tools (Gmail, Calendar, search) & per-user Google OAuth 2.0 | `Python` `LiveKit` `WebRTC` `MCP` `Docker` |
 | **[Multimodal Document Q&A](https://github.com/Sargam-max/multimodal_rag)** | Fully local, privacy-preserving RAG over PDF/DOCX; Docling extraction, Gemma 3 (Ollama) image descriptions, BGE + FAISS + cross-encoder reranking | `Python` `Docling` `FAISS` `FastAPI` `Ollama` |
 | **[Industrial Copilot](https://github.com/Sargam-max/Copilot-admin-frontend)** | Multi-hop LangGraph agent with MCP orchestration pairing Isolation Forest anomaly scoring with Neo4j (LightRAG) root-cause retrieval | `LangGraph` `LiteLLM` `Neo4j` `PostgreSQL` `MCP` |
-| **[Campus Compass](https://github.com/Sargam-max/Campus_connect)** | Semantic search over scanned institutional documents using PaddleOCR, Gemma, and FAISS (**Winner, Hack the Future @ IIT Gandhinagar**) | `Gemma` `FAISS` `PaddleOCR` `FastAPI` |
+| **[Campus Compass](https://github.com/Sargam-max/Campus_connect)** | Semantic search over scanned institutional documents using PaddleOCR, Gemma, and FAISS, with Swagger API docs and three user personas | `Gemma` `FAISS` `PaddleOCR` `FastAPI` |
 | **[Time-Series ML Pipeline](https://github.com/Sargam-max/Timeseries-ds-pipeline)** | Feature selection (77% feature reduction), anomaly detection & multi-horizon forecasting with a 7-metric evaluation suite | `Python` `scikit-learn` `Time-Series` |
 
 ---
 
 ### 🏆 Achievements & Recognition:
 
-- 🥇 **Hack the Future, IIT Gandhinagar (Winner)** — Built a semantic search engine using Gemma, FAISS, and FastAPI
+- 🚀 **HP Power Lab 2.0 (Top 50)**
 - 🛡️ **Cyber-Suraksha National Hackathon (Finalist, 8,500+ teams)** — Built *Sentinel AI*, a two-tier mule-account detection system (XGBoost, GraphSAGE, SHAP)
 - 🎓 **Amazon ML Summer School 2026** — Completed the applied ML program on deep learning and scalable ML systems
 - 🌟 **Grace Hopper Advancing Inclusion Scholar '24 (AnitaB.org)** · **JEE Advanced Top 1.75%** (180,000+ candidates)
