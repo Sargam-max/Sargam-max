@@ -30,6 +30,16 @@
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
+<img align="right" width="350" src="./assets/lofi_coder.gif" alt="Night train lo-fi coding" />
+
+- 🔭 Currently building **Agentic AI systems, Multi-hop RAG pipelines & Edge Computer Vision**
+- 🌱 Diving deeper into **MCP tool orchestration, Knowledge Graphs (Neo4j / LightRAG) & ONNX / TensorRT**
+- 💡 Exploring **LLM evaluation, real-time multimodal voice agents & scalable ML systems**
+- 🌐 **Portfolio:** **[sargam-ml-portfolio.vercel.app](https://sargam-ml-portfolio.vercel.app/)**
+- 📫 Reach me at: **[sargam688@gmail.com](mailto:sargam688@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/sargamtri)**
+
+<br clear="right" />
+
 <table width="100%">
   <tr>
     <td align="center" width="25%">
